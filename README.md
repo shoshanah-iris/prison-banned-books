@@ -1,4 +1,4 @@
-# Exploring Trends Across Banned Books in Prisons as it Pertains to Public Health Topics
+# Exploring Trends Across Banned Books in Prisons as They Pertain to Public Health Topics
 
 ## Central Questions:
 ### Health Literacy & Censorship:
